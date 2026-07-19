@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.tat124rov_cpu.wavez",
+        "sha256_cert_fingerprints": ["E1:C1:AF:AC:70:C0:B2:D9:DD:DE:40:CF:83:33:C6:F2:F1:88:EC:73:81:F6:72:E1:D3:CD:03:65:13:F5:B0:43"]
+      }
+    }]
